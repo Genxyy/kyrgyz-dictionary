@@ -1,0 +1,9 @@
+{
+  "name": "Кыргызча — Русский",
+  "short_name": "Кыргызча",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f7f4",
+  "theme_color": "#176b55",
+  "lang": "ru"
+}
